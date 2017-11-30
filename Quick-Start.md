@@ -51,3 +51,24 @@ suricata-update enable-source et/pro
 Make sure to have your Emerging Threats Pro access code ready as you will be prompted for it.
 
 Now run `suricata-update` againg to download Emerging Threats Pro along with the Attack Detection rules.
+
+## List Enable Sources
+```
+suricata-update list-enabled-sources
+```
+
+## Disable a Source
+```
+suricata-update disable-source et/pro
+```
+
+Disabling a source keeps the source configuration but disables. This is useful when a source requires parameters such as a code that you don't want to lose, which would happen if you removed a source.
+
+Enabling a disabled source re-enables without prompting for user inputs.
+
+## Remove a Source
+```
+suricata-update remove-source et/pro
+```
+This removes the local configuration for this source. Re-enabling _et/pro_ will requiring re-entering your access code.
+```
